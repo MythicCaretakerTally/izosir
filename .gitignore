@@ -1,0 +1,29 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+*.bak
+# https://nextjs.org/docs/pages/guides/environment-variables#test-environment-variables
+.env*.local
+*.env
+*.tsbuildinfo
+*hot-update.js*
+.cache
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+config.json
+coverage/
+dist/
+lerna-debug.log
+node_modules/
+npm-debug.log*
+.claude/.headroom_wrap_*
+.claude/scheduled_tasks.lock
+.claude/worktrees/
+.serena/
+
+# Stryker mutation testing
+.stryker-tmp/
+reports/
+stryker.log
+.vocs/

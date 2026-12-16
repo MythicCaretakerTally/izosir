@@ -1,0 +1,7 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+
+# Client Portal Gateway (IBKR's own binary, downloaded on first run)
+.clientportal.gw/
+
+# Screenshots of a failed gateway login (they show a logged-in brokerage page)
+.gateway-outputs/

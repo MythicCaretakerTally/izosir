@@ -1,0 +1,21 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import type {Fill} from '@typedtrader/exchange';
+
+/** Something that happened on an account that its owner should hear about. */
+export type TradeEvent = {
+  readonly accountId: number;
+  readonly accountName: string;
+  /** A protective stop sold: the fill says at what price, and what it realised where the broker reports it. */
+  readonly fill: Fill;
+  readonly kind: 'stopFilled';
+  /** The account's owner, e.g. `telegram:123`. */
+  readonly userId: string;
+};
+
+/**
+ * Tells an account's owner about a {@link TradeEvent} through one channel: chat, email, a webhook. Each
+ * notifier words the event for its own channel, so a new channel needs no change anywhere else.
+ */
+export type Notifier = {
+  notify(event: TradeEvent): Promise<void>;
+};
